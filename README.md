@@ -51,7 +51,7 @@ The following resources are managed in the Terraform state:
 
 1. **Clone the repository**
 ```bash
-   git clone https://github.com/<your-username>/EcsFarget_Iac.git
+   git clone https://github.com/edwarddume55/aws_ecs_fargate_tf.git
    cd EcsFarget_Iac
 ```
 2. **Initialize Terraform**
