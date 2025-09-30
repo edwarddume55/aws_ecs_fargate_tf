@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+*.venv
+venv/
+env/
+ENV/
+.venv/
+pip-wheel-metadata/
+
+# Virtualenv
+.venv/
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Docker
+*.pid
+*.seed
+*.tar
+*.img
+.dockerignore
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.crash
+*.backup
+.terraform/
+.terraform.lock.hcl
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Local test databases
+*.sqlite3
+
+# Build artifacts
+dist/
+build/
+*.egg
+*.whl
+
+# AWS credentials (don’t commit secrets!)
+.aws/
